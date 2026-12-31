@@ -1,0 +1,11 @@
+# Backend (WalletSystem)
+WalletSystem/target/
+WalletSystem/.settings/
+WalletSystem/.classpath
+WalletSystem/.project
+WalletSystem/src/main/resources/application.properties
+
+# Frontend (wallet-system-frontend)
+wallet-system-frontend/node_modules/
+wallet-system-frontend/dist/
+wallet-system-frontend/.env
